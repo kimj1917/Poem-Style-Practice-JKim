@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'bauhaus_93regular';
+    src: url(fonts/bauhaus_93_regular.woff2) format('woff2'),
+         url(fonts/bauhaus_93_regular.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+div{
+    font-size: 20px;
+    text-align: center;
+    margin-left: auto;
+    width: 50ch;
+    font-family: 'bauhaus_93regular';
+}
